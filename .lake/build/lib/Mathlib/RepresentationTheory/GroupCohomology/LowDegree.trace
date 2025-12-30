@@ -1,0 +1,245 @@
+{"log":
+ [{"message":
+   ".> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib:././.lake/packages/batteries/.lake/build/lib:././.lake/packages/Qq/.lake/build/lib:././.lake/packages/aesop/.lake/build/lib:././.lake/packages/proofwidgets/.lake/build/lib:././.lake/packages/importGraph/.lake/build/lib:././.lake/packages/LeanSearchClient/.lake/build/lib:././.lake/packages/plausible/.lake/build/lib:././.lake/packages/SafeVerify/.lake/build/lib:././.lake/packages/mathlib/.lake/build/lib:././.lake/packages/VerifiedAgora/.lake/build/lib:././.lake/build/lib LD_LIBRARY_PATH= /home/shivansg/.elan/toolchains/leanprover--lean4---v4.17.0/bin/lean ././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean -R ././src/. -o ././.lake/build/lib/Mathlib/RepresentationTheory/GroupCohomology/LowDegree.olean -i ././.lake/build/lib/Mathlib/RepresentationTheory/GroupCohomology/LowDegree.ilean -c ././.lake/build/ir/Mathlib/RepresentationTheory/GroupCohomology/LowDegree.c --json",
+   "level": "trace"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:101:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:108:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:147:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:164:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:181:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:186:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:229:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:232:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:239:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:243:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:256:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:260:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:264:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:287:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:290:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:293:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:296:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:301:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:307:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:311:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:315:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:320:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:342:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:346:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:349:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:353:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:361:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:365:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:371:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:375:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:378:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:383:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:391:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:418:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:422:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:426:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:440:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:489:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:502:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:515:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:547:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:551:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:555:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:569:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:605:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:618:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:631:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:643:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:665:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:677:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:691:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:710:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:734:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:752:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:751:10: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:751:34: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:757:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:756:10: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:756:34: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:767:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:766:10: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:766:34: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:790:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:789:10: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:789:34: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:795:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:794:10: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:794:34: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:807:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:806:10: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:806:34: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:831:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:830:10: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:830:34: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:836:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:835:10: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:835:34: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:848:6: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:847:10: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/LowDegree.lean:847:34: declaration uses 'sorry'",
+   "level": "warning"}],
+ "depHash": "14775263554338578333"}

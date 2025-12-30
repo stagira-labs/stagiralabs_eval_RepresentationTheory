@@ -1,0 +1,44 @@
+{"log":
+ [{"message":
+   ".> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib:././.lake/packages/batteries/.lake/build/lib:././.lake/packages/Qq/.lake/build/lib:././.lake/packages/aesop/.lake/build/lib:././.lake/packages/proofwidgets/.lake/build/lib:././.lake/packages/importGraph/.lake/build/lib:././.lake/packages/LeanSearchClient/.lake/build/lib:././.lake/packages/plausible/.lake/build/lib:././.lake/packages/SafeVerify/.lake/build/lib:././.lake/packages/mathlib/.lake/build/lib:././.lake/packages/VerifiedAgora/.lake/build/lib:././.lake/build/lib LD_LIBRARY_PATH= /home/shivansg/.elan/toolchains/leanprover--lean4---v4.17.0/bin/lean ././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean -R ././src/. -o ././.lake/build/lib/Mathlib/RepresentationTheory/GroupCohomology/Resolution.olean -i ././.lake/build/lib/Mathlib/RepresentationTheory/GroupCohomology/Resolution.ilean -c ././.lake/build/ir/Mathlib/RepresentationTheory/GroupCohomology/Resolution.c --json",
+   "level": "trace"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:111:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:115:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:137:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:142:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:147:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:152:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:198:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:245:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:253:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:386:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:460:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:469:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean:475:8: declaration uses 'sorry'",
+   "level": "warning"}],
+ "depHash": "9135166867231560727"}

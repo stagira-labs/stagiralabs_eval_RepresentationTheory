@@ -1,0 +1,17 @@
+{"log":
+ [{"message":
+   ".> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib:././.lake/packages/batteries/.lake/build/lib:././.lake/packages/Qq/.lake/build/lib:././.lake/packages/aesop/.lake/build/lib:././.lake/packages/proofwidgets/.lake/build/lib:././.lake/packages/importGraph/.lake/build/lib:././.lake/packages/LeanSearchClient/.lake/build/lib:././.lake/packages/plausible/.lake/build/lib:././.lake/packages/SafeVerify/.lake/build/lib:././.lake/packages/mathlib/.lake/build/lib:././.lake/packages/VerifiedAgora/.lake/build/lib:././.lake/build/lib LD_LIBRARY_PATH= /home/shivansg/.elan/toolchains/leanprover--lean4---v4.17.0/bin/lean ././src/./Mathlib/RepresentationTheory/Maschke.lean -R ././src/. -o ././.lake/build/lib/Mathlib/RepresentationTheory/Maschke.olean -i ././.lake/build/lib/Mathlib/RepresentationTheory/Maschke.ilean -c ././.lake/build/ir/Mathlib/RepresentationTheory/Maschke.c --json",
+   "level": "trace"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Maschke.lean:72:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Maschke.lean:80:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Maschke.lean:118:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Maschke.lean:143:8: declaration uses 'sorry'",
+   "level": "warning"}],
+ "depHash": "11358593933534211034"}

@@ -1,0 +1,29 @@
+{"log":
+ [{"message":
+   ".> LEAN_PATH=././.lake/packages/Cli/.lake/build/lib:././.lake/packages/batteries/.lake/build/lib:././.lake/packages/Qq/.lake/build/lib:././.lake/packages/aesop/.lake/build/lib:././.lake/packages/proofwidgets/.lake/build/lib:././.lake/packages/importGraph/.lake/build/lib:././.lake/packages/LeanSearchClient/.lake/build/lib:././.lake/packages/plausible/.lake/build/lib:././.lake/packages/SafeVerify/.lake/build/lib:././.lake/packages/mathlib/.lake/build/lib:././.lake/packages/VerifiedAgora/.lake/build/lib:././.lake/build/lib LD_LIBRARY_PATH= /home/shivansg/.elan/toolchains/leanprover--lean4---v4.17.0/bin/lean ././src/./Mathlib/RepresentationTheory/Character.lean -R ././src/. -o ././.lake/build/lib/Mathlib/RepresentationTheory/Character.olean -i ././.lake/build/lib/Mathlib/RepresentationTheory/Character.ilean -c ././.lake/build/ir/Mathlib/RepresentationTheory/Character.c --json",
+   "level": "trace"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Character.lean:55:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Character.lean:59:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Character.lean:63:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Character.lean:73:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Character.lean:76:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Character.lean:79:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Character.lean:85:8: declaration uses 'sorry'",
+   "level": "warning"},
+  {"message":
+   "././src/./Mathlib/RepresentationTheory/Character.lean:100:8: declaration uses 'sorry'",
+   "level": "warning"}],
+ "depHash": "6007188375360470952"}
