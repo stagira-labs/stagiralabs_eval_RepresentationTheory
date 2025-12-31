@@ -18,9 +18,9 @@
    "././src/./Mathlib/RepresentationTheory/Invariants.lean:90:8: declaration uses 'sorry'",
    "level": "warning"},
   {"message":
-   "././src/./Mathlib/RepresentationTheory/Invariants.lean:99:8: declaration uses 'sorry'",
+   "././src/./Mathlib/RepresentationTheory/Invariants.lean:100:8: declaration uses 'sorry'",
    "level": "warning"},
   {"message":
-   "././src/./Mathlib/RepresentationTheory/Invariants.lean:112:8: declaration uses 'sorry'",
+   "././src/./Mathlib/RepresentationTheory/Invariants.lean:113:8: declaration uses 'sorry'",
    "level": "warning"}],
- "depHash": "5448177870588036150"}
+ "depHash": "3190548906504576024"}

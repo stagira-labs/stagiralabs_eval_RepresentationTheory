@@ -91,6 +91,7 @@ theorem averageMap_invariant (v : V) : averageMap ρ v ∈ invariants ρ := by s
 
 /-- The `averageMap` acts as the identity on the subspace of invariants.
 -/
+@[target]
 theorem averageMap_id (v : V) (hv : v ∈ invariants ρ) : averageMap ρ v = v := by
   rw [mem_invariants] at hv
   simp [average, map_sum, hv, Finset.card_univ, ← Nat.cast_smul_eq_nsmul k _ v, smul_smul]
@@ -114,8 +115,7 @@ theorem mem_invariants_iff_comm {X Y : Rep k G} (f : X.V →ₗ[k] Y.V) (g : G) 
 
 /-- The invariants of the representation `linHom X.ρ Y.ρ` correspond to the representation
 homomorphisms from `X` to `Y`. -/
-@[simps]
-def invariantsEquivRepHom (X Y : Rep k G) : (linHom X.ρ Y.ρ).invariants ≃ₗ[k] X ⟶ Y where
+@[target, simps] def invariantsEquivRepHom (X Y : Rep k G) : (linHom X.ρ Y.ρ).invariants ≃ₗ[k] X ⟶ Y where
   toFun f := ⟨ModuleCat.ofHom f.val, fun g =>
     ModuleCat.hom_ext ((mem_invariants_iff_comm _ g).1 (f.property g))⟩
   map_add' _ _ := rfl
@@ -133,6 +133,7 @@ variable {k : Type u} [Field k] {G : Type u} [Group G]
 
 /-- The invariants of the representation `linHom X.ρ Y.ρ` correspond to the representation
 homomorphisms from `X` to `Y`. -/
+@[target]
 def invariantsEquivFDRepHom (X Y : FDRep k G) : (linHom X.ρ Y.ρ).invariants ≃ₗ[k] X ⟶ Y := by
   rw [← FDRep.forget₂_ρ, ← FDRep.forget₂_ρ]
   -- Porting note: The original version used `linHom.invariantsEquivRepHom _ _ ≪≫ₗ`

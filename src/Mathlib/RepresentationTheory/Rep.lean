@@ -267,8 +267,7 @@ variable {k G}
 
 /-- Given an element `x : A`, there is a natural morphism of representations `k[G] ⟶ A` sending
 `g ↦ A.ρ(g)(x).` -/
-@[simps]
-def leftRegularHom (A : Rep k G) (x : A) : leftRegular k G ⟶ A where
+@[target, simps] def leftRegularHom (A : Rep k G) (x : A) : leftRegular k G ⟶ A where
   hom := ModuleCat.ofHom <| Finsupp.lift A k G fun g => A.ρ g x
   comm _ := by ext; simp [ModuleCat.endRingEquiv]
 
@@ -303,8 +302,7 @@ variable [Group G] (A B C : Rep k G)
 /-- Given a `k`-linear `G`-representation `(A, ρ₁)`, this is the 'internal Hom' functor sending
 `(B, ρ₂)` to the representation `Homₖ(A, B)` that maps `g : G` and `f : A →ₗ[k] B` to
 `(ρ₂ g) ∘ₗ f ∘ₗ (ρ₁ g⁻¹)`. -/
-@[simps]
-protected def ihom (A : Rep k G) : Rep k G ⥤ Rep k G where
+@[target, simps] protected def ihom (A : Rep k G) : Rep k G ⥤ Rep k G where
   obj B := Rep.of (Representation.linHom A.ρ B.ρ)
   map := fun {X} {Y} f =>
     { hom := ModuleCat.ofHom (LinearMap.llcomp k _ _ _ f.hom.hom)
@@ -312,7 +310,7 @@ protected def ihom (A : Rep k G) : Rep k G ⥤ Rep k G where
   map_id := fun _ => by ext; rfl
   map_comp := fun _ _ => by ext; rfl
 
-@[simp] theorem ihom_obj_ρ_apply {A B : Rep k G} (g : G) (x : A →ₗ[k] B) :
+@[target, simp] theorem ihom_obj_ρ_apply {A B : Rep k G} (g : G) (x : A →ₗ[k] B) :
     -- Hint to put this lemma into `simp`-normal form.
     DFunLike.coe (F := (Representation k G (↑A.V →ₗ[k] ↑B.V)))
     ((Rep.ihom A).obj B).ρ g x = B.ρ g ∘ₗ x ∘ₗ A.ρ g⁻¹ :=
@@ -321,6 +319,7 @@ protected def ihom (A : Rep k G) : Rep k G ⥤ Rep k G where
 /-- Given a `k`-linear `G`-representation `A`, this is the Hom-set bijection in the adjunction
 `A ⊗ - ⊣ ihom(A, -)`. It sends `f : A ⊗ B ⟶ C` to a `Rep k G` morphism defined by currying the
 `k`-linear map underlying `f`, giving a map `A →ₗ[k] B →ₗ[k] C`, then flipping the arguments. -/
+@[target]
 def homEquiv (A B C : Rep k G) : (A ⊗ B ⟶ C) ≃ (B ⟶ (Rep.ihom A).obj C) where
   toFun f :=
     { hom := ModuleCat.ofHom <| (TensorProduct.curry f.hom.hom).flip
@@ -371,7 +370,7 @@ theorem ihom_ev_app_hom (A B : Rep k G) :
     Action.Hom.hom ((ihom.ev A).app B) = ModuleCat.ofHom
       (TensorProduct.uncurry k A (A →ₗ[k] B) B LinearMap.id.flip) := by sorry
 
-@[simp] theorem ihom_coev_app_hom (A B : Rep k G) :
+@[target, simp] theorem ihom_coev_app_hom (A B : Rep k G) :
     Action.Hom.hom ((ihom.coev A).app B) = ModuleCat.ofHom (TensorProduct.mk k _ _).flip :=
   ModuleCat.hom_ext <| LinearMap.ext fun _ => LinearMap.ext fun _ => rfl
 
@@ -528,6 +527,7 @@ theorem unit_iso_comm (V : Rep k G) (g : G) (x : V) :
       (toModuleMonoidAlgebra.obj V)).ρ g).toFun (unitIsoAddEquiv x) := by sorry
 
 /-- Auxiliary definition for `equivalenceModuleMonoidAlgebra`. -/
+@[target]
 def unitIso (V : Rep k G) : V ≅ (toModuleMonoidAlgebra ⋙ ofModuleMonoidAlgebra).obj V :=
   Action.mkIso
     (LinearEquiv.toModuleIso
@@ -544,6 +544,7 @@ def unitIso (V : Rep k G) : V ≅ (toModuleMonoidAlgebra ⋙ ofModuleMonoidAlgeb
     fun g => by ext; apply unit_iso_comm
 
 /-- The categorical equivalence `Rep k G ≌ ModuleCat (MonoidAlgebra k G)`. -/
+@[target]
 def equivalenceModuleMonoidAlgebra : Rep k G ≌ ModuleCat.{u} (MonoidAlgebra k G) where
   functor := toModuleMonoidAlgebra
   inverse := ofModuleMonoidAlgebra

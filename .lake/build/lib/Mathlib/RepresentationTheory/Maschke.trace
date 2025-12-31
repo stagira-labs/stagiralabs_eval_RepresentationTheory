@@ -9,9 +9,9 @@
    "././src/./Mathlib/RepresentationTheory/Maschke.lean:80:8: declaration uses 'sorry'",
    "level": "warning"},
   {"message":
-   "././src/./Mathlib/RepresentationTheory/Maschke.lean:118:8: declaration uses 'sorry'",
+   "././src/./Mathlib/RepresentationTheory/Maschke.lean:122:8: declaration uses 'sorry'",
    "level": "warning"},
   {"message":
-   "././src/./Mathlib/RepresentationTheory/Maschke.lean:143:8: declaration uses 'sorry'",
+   "././src/./Mathlib/RepresentationTheory/Maschke.lean:149:8: declaration uses 'sorry'",
    "level": "warning"}],
- "depHash": "11358593933534211034"}
+ "depHash": "9540289608300384686"}

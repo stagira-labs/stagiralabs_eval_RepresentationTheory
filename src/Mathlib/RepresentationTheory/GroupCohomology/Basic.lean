@@ -205,6 +205,7 @@ theorem inhomogeneousCochains.d_def (n : ℕ) :
 
 /-- Given a `k`-linear `G`-representation `A`, the complex of inhomogeneous cochains is isomorphic
 to `Hom(P, A)`, where `P` is the standard resolution of `k` as a trivial `G`-representation. -/
+@[target]
 def inhomogeneousCochainsIso : inhomogeneousCochains A ≅ linearYonedaObjResolution A := by
   refine HomologicalComplex.Hom.isoOfComponents (fun i =>
     (Rep.diagonalHomEquiv i A).toModuleIso.symm) ?_
@@ -250,6 +251,7 @@ abbrev groupCohomologyπ [Group G] (A : Rep k G) (n : ℕ) :
 
 /-- The `n`th group cohomology of a `k`-linear `G`-representation `A` is isomorphic to
 `Extⁿ(k, A)` (taken in `Rep k G`), where `k` is a trivial `k`-linear `G`-representation. -/
+@[target]
 def groupCohomologyIsoExt [Group G] (A : Rep k G) (n : ℕ) :
     groupCohomology A n ≅ ((Ext k (Rep k G) n).obj (Opposite.op <| Rep.trivial k G k)).obj A :=
   isoOfQuasiIsoAt (HomotopyEquiv.ofIso (inhomogeneousCochainsIso A)).hom n ≪≫

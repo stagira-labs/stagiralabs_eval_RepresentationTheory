@@ -96,11 +96,14 @@ lemma sumOfConjugates_apply (v : W) : π.sumOfConjugates G v = ∑ g : G, π.con
 
 /-- In fact, the sum over `g : G` of the conjugate of `π` by `g` is a `k[G]`-linear map.
 -/
+@[target]
 def sumOfConjugatesEquivariant : W →ₗ[MonoidAlgebra k G] V :=
   MonoidAlgebra.equivariantOfLinearOfComm (π.sumOfConjugates G) fun g v => by
     simp only [sumOfConjugates_apply, Finset.smul_sum, conjugate_apply]
     refine Fintype.sum_bijective (· * g) (Group.mulRight_bijective g) _ _ fun i ↦ ?_
     simp only [smul_smul, single_mul_single, mul_inv_rev, mul_inv_cancel_left, one_mul]
+
+@[target]
 
 theorem sumOfConjugatesEquivariant_apply (v : W) :
     π.sumOfConjugatesEquivariant G v = ∑ g : G, π.conjugate g v :=
@@ -111,12 +114,15 @@ section
 /-- We construct our `k[G]`-linear retraction of `i` as
 $$ \frac{1}{|G|} \sum_{g \in G} g⁻¹ • π(g • -). $$
 -/
+@[target]
 def equivariantProjection : W →ₗ[MonoidAlgebra k G] V :=
   Ring.inverse (Fintype.card G : k) • π.sumOfConjugatesEquivariant G
 
 @[target]
 theorem equivariantProjection_apply (v : W) :
     π.equivariantProjection G v = Ring.inverse (Fintype.card G : k) • ∑ g : G, π.conjugate g v := by sorry
+
+@[target]
 
 theorem equivariantProjection_condition (hcard : IsUnit (Fintype.card G : k))
     (h : ∀ v : V, π (i v) = v) (v : V) : (π.equivariantProjection G) (i v) = v := by
@@ -145,6 +151,8 @@ theorem exists_leftInverse_of_injective
     ∃ g : W →ₗ[MonoidAlgebra k G] V, g.comp f = LinearMap.id := by sorry
 
 namespace Submodule
+
+@[target]
 
 theorem exists_isCompl (p : Submodule (MonoidAlgebra k G) V) :
     ∃ q : Submodule (MonoidAlgebra k G) V, IsCompl p q := by
